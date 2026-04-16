@@ -272,6 +272,16 @@ Done:
 - Reports are private to the owner.
 - The feature is clearly distinct from `dec-camjyo`: DevTrail uses LLM for personal growth analysis, while dec-camjyo uses LLM for document-grounded business workflow support.
 
+## Deployment Policy
+
+DevTrail is a portfolio demo, not a formally released public SNS.
+
+- Deploy a demo environment so reviewers can operate the app.
+- Use seeded demo developers, DevLogs, tags, and AtCoder records.
+- Do not position the service as a public community with moderation guarantees.
+- Disable or clearly constrain real user-generated content if deployed publicly.
+- Present the app as a working prototype that demonstrates SNS design, tagging, search, analytics, and future LLM feedback.
+
 ## Public Routes
 
 Target routes:
