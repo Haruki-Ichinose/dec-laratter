@@ -21,6 +21,9 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'bio',
+        'github_url',
+        'atcoder_id',
     ];
 
     /**
@@ -60,5 +63,10 @@ class User extends Authenticatable
     public function followers()
     {
         return $this->belongsToMany(self::class, "follows", "following_id", "user_id")->withTimestamps();
+    }
+
+    public function publicDevLogs()
+    {
+        return $this->userTweets()->where('visibility', 'public');
     }
 }
