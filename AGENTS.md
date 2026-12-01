@@ -1,7 +1,7 @@
 # AGENTS.md
 
-このファイルは AI エージェント（Claude Code / Codex）がこの repository を扱うときの指針である。
-`CLAUDE.md` は本ファイルへのリダイレクトなので、**指針の追記・変更は本ファイルに対して行う。**
+このファイルは AI エージェント（Codex / Claude Code / Antigravity）がこの repository を扱うときの指針である。
+`CLAUDE.md` は置かない。**指針の追記・変更は本ファイルに対して行う。**
 
 ## 位置づけ
 
@@ -23,7 +23,7 @@ DEC 課題提出時のまま残っている場合があるので、実装方針�
 
 **このマシンの PHP は 8.5.9 で、`composer.lock` は 8.3 以下を前提にしている。**
 そのため `composer install` がローカルの PHP で通らない。
-Sail / Docker 経由でコンテナ内の PHP を使うこと。
+Sail / Docker 経由でコンテナ内の PHP を使うこと（`vendor/` がローカルに無い場合は、先に PHP 8.3 以下の Docker コンテナで `composer install` してから実行する）。
 
 ```bash
 ./vendor/bin/sail up -d
